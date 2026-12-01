@@ -1,6 +1,6 @@
 # Summer 2027 Tech Internships in Finland
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 5 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -26,4 +26,4 @@
 | **Ericsson** | Research Summer Interns: Security Research | Kirkkonummi +1 | [Apply](https://jobs.ericsson.com/careers/job/563121777584524) | Nov 20 |
 | **Dallas Fort Worth International (DFW) Airport** | 2027 Undergraduate Summer Internship- Technology Project Management | Uusimaa +1 | [Apply](https://dfwairport.wd5.myworkdayjobs.com/external/job/airport-headquarters/xmlname-2027-undergraduate-summer-internship--technology-project-management_jr102111-1) | Sep 14 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

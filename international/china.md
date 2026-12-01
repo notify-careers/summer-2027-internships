@@ -1,6 +1,6 @@
 # Summer 2027 Tech Internships in China
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 73 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -89,4 +89,4 @@
 | **NVIDIA** | Compute System Arch AI Infra Intern - 2027 | Shanghai | [Apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/china-shanghai/compute-system-arch-ai-infra-intern---2027_jr2023889) | Sep 4 |
 | **UPS** | 2027 Industrial Engineering Summer Intern - Los Angeles CA - Fremont CA | Kowloon +3 | [Apply](https://hcmportal.wd5.myworkdayjobs.com/search/job/us---olympic-caoly/xmlname-2027-industrial-engineering-summer-intern---los-angeles-ca---fremont-ca_r26030706) | Sep 1 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

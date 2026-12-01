@@ -1,6 +1,6 @@
 # Summer 2027 Tech Internships in Italy
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 14 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -40,4 +40,4 @@
 | **Amazon** | Program Manager Intern ITA 2027 - MXP3 site | Vercelli +1 | [Apply](https://www.amazon.jobs/en/jobs/10559132) | Sep 23 |
 | **Amazon** | Program Manager Intern ITA 2027 | Lombardy +1 | [Apply](https://www.amazon.jobs/en/jobs/10559115) | Sep 23 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

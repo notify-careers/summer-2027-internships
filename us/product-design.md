@@ -1,6 +1,6 @@
 # Summer 2027 Product Management & UX Design Internships (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 315 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -324,4 +324,4 @@
 | **McKesson** | Commercial Support Intern - Summer 2027 | Irving, TX (remote) | [Apply](https://mckesson.wd3.myworkdayjobs.com/external_careers/job/usa-tx-irving/commercial-support-intern---summer-2027_jr0151538) | Sep 2 |
 | **Barclays** | US Consumer Bank Analyst Summer Internship Program 2027 Wilmington | Wilmington, DE | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/wilmington-125-south-west-street/us-consumer-bank-analyst-summer-internship-program-2027-wilmington_jr-0000130414) | Sep 1 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

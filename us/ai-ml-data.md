@@ -1,6 +1,6 @@
 # Summer 2027 AI, ML & Data Science Internships (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 868 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -877,4 +877,4 @@
 | **Capital One** | Current Master's - Data Science Internship - Summer 2027 | San Francisco, CA +7 | [Apply](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/mclean-va/current-master-s---data-science-internship---summer-2027_r244285-1) | Jul 20 |
 | **Akuna Capital** | Quantitative Research Intern, Summer 2027 | Chicago, IL | [Apply](https://www.akunacapital.com/careers/job/8036614/?gh_jid=8036614) | Jul 18 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

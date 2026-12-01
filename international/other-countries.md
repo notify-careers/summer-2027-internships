@@ -1,6 +1,6 @@
 # Summer 2027 Tech Internships: other countries
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 52 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -78,4 +78,4 @@
 | **Mastercard** | Global Markets Intern, Summer 2027 - Cairo, Egypt | Cairo, Egypt | [Apply](https://mastercard.wd1.myworkdayjobs.com/corporatecareers/job/cairo-egypt/global-markets-intern--summer-2027---cairo--egypt_r-291975-2) | Sep 26 |
 | **Accenture** | Bli med på vårt Summer Internship 2027 i Design! | Norway | [Apply](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/oslo/bli-med-p-vrt-summer-internship-2027-i-design-_r00349987) | Sep 10 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

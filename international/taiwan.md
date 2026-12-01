@@ -1,6 +1,6 @@
 # Summer 2027 Tech Internships in Taiwan
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 8 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -29,4 +29,4 @@
 |---|---|---|---|---|
 | **Google** | Product Design Engineering Intern, 2027 | New Taipei City +1 | [Apply](https://www.google.com/about/careers/applications/jobs/results/136501832733074118) | Nov 16 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

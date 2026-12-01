@@ -1,6 +1,6 @@
 # Summer 2027 Tech Internships in Canada
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 66 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -92,4 +92,4 @@
 | **Manulife** | Summer Intern 2027 - Product Management & Risk Technology | Toronto +1 | [Apply](https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/toronto-ontario/summer-intern-2027---product-management---risk-technology_jr26080875) | Oct 8 |
 | **Lyft** | UX Research Intern (Summer 2027) | Toronto +1 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002) | Sep 28 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

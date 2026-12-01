@@ -1,6 +1,6 @@
 # Summer 2027 Tech Internships in Poland
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 14 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -40,4 +40,4 @@
 | **Revolut** | Internship Programme 2027: Product Owner (UX) | Lisbon +9 | [Apply](https://www.revolut.com/en-US/careers/position/internship-programme-2027-product-owner-ux-d19156aa-506a-4cf5-bea2-2f4c999a1c41/) | Nov 19 |
 | **Revolut** | Internship Programme 2027: Product Designer | Lisbon +9 | [Apply](https://www.revolut.com/en-US/careers/position/internship-programme-2027-product-designer-c2c28fdc-8cc9-4b3f-9e9b-126c723edb7a/) | Nov 19 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

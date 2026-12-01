@@ -1,6 +1,6 @@
 # Summer 2027 Software Engineering Internships (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 749 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -758,4 +758,4 @@
 | **Five Rings** | Summer Intern 2027 - Software Developer | New York, NY | [Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5349707008) | Jul 18 |
 | **Tower Research Capital** | Quantitative Developer Intern - Summer 2027 | New York, NY +1 | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8044334) | Jul 5 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

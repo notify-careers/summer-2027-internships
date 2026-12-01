@@ -1,6 +1,6 @@
 # Summer 2027 Tech Internships in France
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 13 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -39,4 +39,4 @@
 | **Texas Instruments** | Internship for 2027: Innovative Medical healthcare solutions for the wellbeing and advanced wearable applicat… | Issy-les-Moulineaux +1 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25018769) | Oct 16 |
 | **Amazon** | Program Manager Intern FRANCE 2027 | Clichy +1 | [Apply](https://www.amazon.jobs/en/jobs/10561659) | Sep 27 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

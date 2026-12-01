@@ -1,6 +1,6 @@
 # Summer 2027 Tech Internships in Malaysia
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 6 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -27,4 +27,4 @@
 | **SAS** | CareerStart@SAS 2027 - Technical Support Intern | Kuala Lumpur | [Apply](https://globalcareers-sas.icims.com/jobs/42687/job) | Nov 19 |
 | **DXC Technology** | Network Operation Analyst Level 1 Internship (2026/2027 Intake) | Petaling Jaya +1 | [Apply](https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/mys---petaling-jaya/network-operation-analyst-level-1-internship--2026-intake-_51580570) | Oct 7 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

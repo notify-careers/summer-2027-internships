@@ -1,6 +1,6 @@
 # Summer 2027 Tech Internships in Thailand
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 22 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -48,4 +48,4 @@
 | **Michelin** | Michelin Top Challenge Internship 2027 | Hatyai city municipality +7 | [Apply](https://michelinhr.wd3.myworkdayjobs.com/michelin/job/laem-chabang/michelin-top-challenge-internship-2027_r-2026041048) | Nov 1 |
 | **Bosch** | Internship 2027, Administration Executive (DCEA/STH) | Rayong Province +1 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000153089795) | Oct 1 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

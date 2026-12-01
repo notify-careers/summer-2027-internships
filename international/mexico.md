@@ -1,6 +1,6 @@
 # Summer 2027 Tech Internships in Mexico
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 11 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -32,4 +32,4 @@
 | **Cummins** | Students Program Ciénega de Flores 2027-1 | Las Flores +1 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2437974) | Sep 11 |
 | **Stanley Black & Decker** | Engineering Co-op / Summer Intern | Apodaca +1 | [Apply](https://sbdinc.wd1.myworkdayjobs.com/stanley_black_decker_career_site/job/ciudad-apodaca-nuevo-len-mexico/engineering-co-op---summer-intern_req-1000052355) | Sep 10 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
